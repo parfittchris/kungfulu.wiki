@@ -1,5 +1,5 @@
-Welcome to my Hulu Website Clone!
+Welcome to Kungfulu!
 
-# HULU Clone Index
+# Kungfulu Index
 * [Database Schema](https://github.com/parfittchris/hulu-clone/wiki/Database-Schema)
 * [MVP List](https://github.com/parfittchris/hulu-clone/wiki/MVP-List)
