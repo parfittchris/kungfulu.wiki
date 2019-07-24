@@ -1,6 +1,6 @@
 # MVP List
 
-HULU - The premiere subscription video service in US and beyond; gives its subscribers access to hundreds of hit movies and tv shows. Users are able to search, play movies and shows by clicking on their thumbnails, and add/remove/update movies and tv shows into their own profile.
+KungFulu - The premiere subscription video service for Kung Fu enthusiasts around the world. Subscribers have access to hit movies, tv shows, and other videos prominently featuring the the sacred martial art. Users are able to search for videos, play videos by clicking on their thumbnails, and add/remove/update videos connected to their personal profile.
 
 ## 1. Hosting on Heroku (7/30/2019)
 
