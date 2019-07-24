@@ -13,18 +13,18 @@
 * Index on name, email, and session-token
 
 
-# Films & Shows
+# Films & Videos
 | Column Name |    Data   |       Details       |
 |:-----------:|:---------:|:-------------------:|
 |      id     |    int    | prime.key, not null |
 |    Title    |    str    |  not null, indexed  |
-|  Lead Actor |    str    |       indexed       |
+|    Actor    |    str    |       indexed       |
 | Date Filmed |  datetime |                     |
 |  Created At |  datetime |       not null      |
 |  Updated At |  datetime |       not null      |
 
 * index on Title
-* index on Lead Actor
+* index on Actor
 
 # Favorited Movies
 | Column Name |   Data   |       Details       |
