@@ -21,10 +21,3 @@ The following routes, defined in App, will render components between NavBar and 
 * /users/:userId
   * ProfileComponent
   * LikedMovies
-ChirpIndexItem
-/chirps/new
-ChirpForm
-/chirps/:chirpId
-ChirpShow
-/chirps/:chirpId/edit
-ChirpForm
