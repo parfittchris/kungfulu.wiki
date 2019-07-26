@@ -1,4 +1,4 @@
-<prev>
+<pre>
 HTML
 GET / StaticPagesController#root
 API Endpoints
@@ -29,4 +29,4 @@ sample state
 schema
 Clone this wiki locally
 https://github.com/appacademy/bluebird.wiki.git
-<prev/>
+<pre/>
