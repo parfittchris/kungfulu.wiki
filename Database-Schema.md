@@ -20,6 +20,8 @@
 |     year    |     int    |      not null      |
 |    rating   |     int    |      not null      |
 | description |    text    |      not null      |
+|  video_url  |   string   |      not null      |
+| category_ids|   array    |      not null      |
 |  created at | timestamps |      not null      |
 |  updated at | timestamps |      not null      |
 
@@ -31,6 +33,8 @@
 |     year    |     int    |      not null      |
 |    rating   |     int    |      not null      |
 | description |    text    |      not null      |
+|  video_url  |   string   |      not null      |
+| category_ids|   array    |      not null      |
 |  created at | timestamps |      not null      |
 |  updated at | timestamps |      not null      |
 
