@@ -12,7 +12,7 @@
 ## Shows
 * GET /api/shows- returns show index
 * GET /api/shows/:showId - returns show
-## Season
+## Seasons
 * GET /api/shows/showId/seasons - returns all seasons
 * GET /api/shows/showId/:seasonId - returns season
 ## Episodes
