@@ -7,9 +7,16 @@
 * POST /api/session - log in
 * DELETE /api/session - log out
 ## Movies
-* GET /api/users - returns the movie information for index movie page
-* GET /api/movies/:id - returns movie
-## Liked Movies
-* GET /api/users/:user_id/likes - Shows user liked movies
-* POST /api/users/:movie_id/likes - like a movie
-* DELETE /api/users/:movie_id/likes - unlikes a movie
+* GET /api/movies - returns movie index
+* GET /api/movies/movieId - returns movie
+## Shows
+* GET /api/shows- returns show index
+* GET /api/shows/showId - returns show
+## Season
+* GET /api/shows/showId/seasons - returns season
+* GET /api/shows/showId/seasonId - returns season
+## Episodes
+* GET /api/shows/showId/seasonId/episodeId - returns episode
+## myStuff
+* GET /api/myStuff - returns users liked content
+
