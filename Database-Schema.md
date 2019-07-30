@@ -39,6 +39,7 @@
 |:-----------:|:--------:|:------------------:|
 |      id     |    int   | prim.key, not null |
 |    number   |    int   |      not null      |
+|   show_id   |    int   |      not null      |
 |  created at | datetime |      not null      |
 |  updated at | datetime |      not null      |
 
