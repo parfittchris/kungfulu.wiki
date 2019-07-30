@@ -21,39 +21,55 @@
         favorites: []
       }
     },
-    filmTitle: {
+    movies: {
       14: {
         id: 14,
         title: "Shanghai Knights,
-        actor: "Jackie Chan",
-        date: "01/01/2011"
+        year: 2003,
+        rating: 5,
+        description: "KungFu meets the wild west",
+        video_url: "www.kungfulu.com/shanghaiKnights"
+        category_ids: [1,2]
       },
-      27: {
-        id: 27,
-        title: "Bruce Lee: The Man",
-        actor: "Bruce Lee",
-        date: "04/17/1997"
-      },
-      id: 14,
-        title: "Jackie Chan vs. The Volcano",
-        actor: "The Volcano"
-        date: "07/07/1997"
     },
-    likeMovies: {
-      10: {
-        user_id: 11,
-        movie_id: 1,
+    shows: {
+      7: {
+        id: 7,
+        title: "Seinfeld",
+        year: 1992,
+        rating: 10,
+        description: "Jerry Seinfeld's personal Show",
+        video_url: "www.kungfulu.com/seinfeld"
+        season_ids: [1,2,3,4,5,6,7,8,9]
+        category_ids: [3,7]
       },
-      11: {
-        user_id: 25,
-        movie_id: 1,
-      },
-      12: {
-        user_id: 25,
-        movie_id: 3,
-      },
-    }
-  },
+    },
+    seasons: {
+      1: {
+        id: 1,
+        number: 6,
+        episode_ids: [1,2,3,4,5,7,8,9]
+      }
+    },
+  episodes: {
+      1: {
+        id: 1,
+        title: "The Soup Nazi",
+        number: 1,
+        description: "Elaine can't buy soup.",
+        video_url: "www.kungfulu/seinfeld/season4/episode1",
+        season_id: 4,
+        show_id: 7,
+      }
+    },
+ categories: {
+      4: {
+        id: 4
+        name: "Comedy",
+        show_ids: [7],
+        movie_ids: [3],
+     }
+   }
   ui: {
     loading: true/false
   },
