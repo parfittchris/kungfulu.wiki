@@ -1,5 +1,5 @@
 # HTML
-* GET / StaticPagesController#root
+* POST / StaticPagesController#root
 # API Endpoints
 ## users
 * CREATE /api/users - sign up
