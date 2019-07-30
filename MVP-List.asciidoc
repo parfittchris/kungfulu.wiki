@@ -17,14 +17,15 @@ KungFulu - The premiere subscription video service for Kung Fu enthusiasts aroun
        version of that movie playing
      * Videos have a show page for users to see more details
      * Hovering over a movie thumbnail makes available option 
-       to go to details page and add to user profile (bonus)
+       to go to details page and add to user profile
 
-## 4. Categories and Search (2 days 8/6/2019)
-     * Users can search for videos using the search bar
+## 4. Categories and Video Player (2 days 8/6/2019)
      * Videos are split up by genres. Genres can be directly 
        searched via link
+     * Videos continue to play in a miniaturized window while viewers are browsing the rest of the site
 
-## 5. User List  (2 days 8/7/2019)
+## 5. User List and Search  (2 days 8/7/2019)
+     * Users can search for videos using the search bar
      * Users will have a list of movies and shows they've 
        selected
      * Users will be able to add, see, remove, and update 
