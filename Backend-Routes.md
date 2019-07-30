@@ -13,10 +13,11 @@
 * GET /api/shows- returns show index
 * GET /api/shows/showId - returns show
 ## Season
-* GET /api/shows/showId/seasons - returns season
+* GET /api/shows/showId/seasons - returns all seasons
 * GET /api/shows/showId/seasonId - returns season
 ## Episodes
-* GET /api/shows/showId/seasonId/episodeId - returns episode
+* GET /api/shows/showId/seasonId/episodes - returns all episodes
+* GET /api/shows/showId/seasonId/:episodeId - returns episode
 ## myStuff
 * GET /api/myStuff - returns users liked content
 
