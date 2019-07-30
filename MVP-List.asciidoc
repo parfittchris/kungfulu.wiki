@@ -28,7 +28,7 @@ KungFulu - The premiere subscription video service for Kung Fu enthusiasts aroun
        directly searched via hyperlink
      * Users can search for videos using the search bar
      
-##6  User MyStuff (1 Day 8/8/2019) 
+## 6. User MyStuff (1 Day 8/8/2019) 
      * Users will have a list of movies and shows they've 
        selected
      * Users will be able to add, see, remove, and update 
