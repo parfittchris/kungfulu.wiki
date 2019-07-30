@@ -50,8 +50,9 @@
 |    title    |  string  |      not null      |
 |    number   |    int   |      not null      |
 | description |   text   |      not null      |
+|  season_id  |    int   |      not null      |
 |  created at | datetime |      not null      |
-| updated at  | datetime |      not null      |
+|  updated at | datetime |      not null      |
 
 # Categories
 | Column Name |   Data   |       Details      |
