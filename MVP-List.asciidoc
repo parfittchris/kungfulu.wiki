@@ -10,7 +10,7 @@ KungFulu - The premiere subscription video service for Kung Fu enthusiasts aroun
      * Users cannot add content to their profile without 
        logging in
 
-## 3. Display videos (3 days 8/4/2019)
+## 3. Display videos (2 days 8/3/2019)
      * Viewers can see multiple videos on the movie index 
        page
      * Viewers can 'click' a video to see a full screen 
@@ -19,16 +19,19 @@ KungFulu - The premiere subscription video service for Kung Fu enthusiasts aroun
      * Hovering over a movie thumbnail makes available option 
        to go to details page and add to user profile
 
-## 4. Video Player (2 days 8/6/2019)
-     * Videos are split up by genres. Genres can be directly 
-       searched via link
-     * Videos continue to play in a miniaturized window while viewers are browsing the rest of the site
+## 4. Video Player (1 day 8/4/2019)
+     * Videos continue to play in a miniaturized window while 
+       viewers are browsing the rest of the site
 
-## 5. Categories and Search  (2 days 8/7/2019)
+## 5. Categories and Search  (2 days 8/6/2019)
+     * Videos have different categories. Categories can be 
+       directly searched via hyperlink
      * Users can search for videos using the search bar
+     
+##6  User MyStuff (1 Day 8/8/2019) 
      * Users will have a list of movies and shows they've 
        selected
      * Users will be able to add, see, remove, and update 
        items they've selected
 
-## 7. Production README and finalize (1 day 8/8/2019)
+## 7. Production README and finalize (1 day 8/9/2019)
