@@ -23,7 +23,16 @@
 |  created at | timestamps |      not null      |
 |  updated at | timestamps |      not null      |
 
-
+# Shows
+| Column Name |    Data    |       Details      |
+|:-----------:|:----------:|:------------------:|
+|      id     |     int    | prim.key, not null |
+|    title    |   string   |      not null      |
+|     year    |     int    |      not null      |
+|    rating   |     int    |      not null      |
+| description |    text    |      not null      |
+|  created at | timestamps |      not null      |
+|  updated at | timestamps |      not null      |
 
 # Seasons
 | Column Name |   Data   |       Details      |
@@ -43,4 +52,19 @@
 |  created at | datetime |      not null      |
 | updated at  | datetime |      not null      |
 
+# Categories
+| Column Name |   Data   |       Details      |
+|:-----------:|:--------:|:------------------:|
+|      id     |    int   | prim.key, not null |
+|     name    |  string  |      not null      |
+|  created at | datetime |      not null      |
+|  updated at | datetime |      not null      |
 
+# Video Categories
+| Column Name |   Data   |       Details      |
+|:-----------:|:--------:|:------------------:|
+|      id     |    int   | prim.key, not null |
+|   video_id  |    int   |      not null      |
+|  video_type |  string  |      not null      |
+|  created at | datetime |      not null      |
+|  updated at | datetime |      not null      |
