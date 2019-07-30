@@ -68,3 +68,13 @@
 |  video_type |  string  |      not null      |
 |  created at | datetime |      not null      |
 |  updated at | datetime |      not null      |
+
+# myStuff
+| Column Name |   Data   |       Details      |
+|:-----------:|:--------:|:------------------:|
+|      id     |    int   | prim.key, not null |
+|   user_id   |    int   |      not null      |
+|   video_id  |    int   |      not null      |
+|  video_type |  string  |      not null      |
+|  created at | datetime |      not null      |
+|  updated at | datetime |      not null      |
