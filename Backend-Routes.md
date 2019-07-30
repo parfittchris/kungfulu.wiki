@@ -8,13 +8,13 @@
 * DELETE /api/session - log out
 ## Movies
 * GET /api/movies - returns movie index
-* GET /api/movies/movieId - returns movie
+* GET /api/movies/:movieId - returns movie
 ## Shows
 * GET /api/shows- returns show index
-* GET /api/shows/showId - returns show
+* GET /api/shows/:showId - returns show
 ## Season
 * GET /api/shows/showId/seasons - returns all seasons
-* GET /api/shows/showId/seasonId - returns season
+* GET /api/shows/showId/:seasonId - returns season
 ## Episodes
 * GET /api/shows/showId/seasonId/episodes - returns all episodes
 * GET /api/shows/showId/seasonId/:episodeId - returns episode
