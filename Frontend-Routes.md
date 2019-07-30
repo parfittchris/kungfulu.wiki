@@ -14,10 +14,16 @@ The following routes, defined in App, will render components between NavBar and 
   * SessionForm
 * /signup
   * SessionForm
-* /feed
-  * MoviesIndex
-* MovieIndexItem
-  * /movies/:movieId
+* /feature
+  * Top Feature Bar
+* /videos
+  * Video Display bar
+* /videos/show/:id
+  * Video details page
+* /videos/watch/:id
+  * Video viewer page
+* /category
+  * Category search container
 * /users/:userId
   * ProfileComponent
   * LikedMovies
